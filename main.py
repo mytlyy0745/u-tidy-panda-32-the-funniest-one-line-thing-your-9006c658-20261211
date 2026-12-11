@@ -10,8 +10,8 @@ tabs it never got to close.
 import os
 
 LAST_WORDS = (
-    "Tell my charger I loved her, delete my browser history, "
-    "and close one tab for me. Just once."
+    "2% left. Tell my charger I loved her, delete my browser history, "
+    "and close one of my 47 tabs. Just once."
 )
 
 MAX_CHARS = 120
